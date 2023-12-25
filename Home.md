@@ -1,5 +1,3 @@
-Certainly! Below is the equivalent Markdown (`.md`) version of the content. Note that Markdown doesn't support advanced styling like HTML and CSS, so it's a more simplified representation.
-
 ```markdown
 # Flutter YouTube Player
 
